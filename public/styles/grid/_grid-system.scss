@@ -1,0 +1,34 @@
+.container {
+    width: 100%;
+    max-width: $container-max-width;
+    margin-left: auto;
+    margin-right: auto;
+  //   @include custom {
+  //     max-width: initial;
+  //     padding-left: 32px;
+  //     padding-right: 32px;
+  //   }
+  //   @include small {
+  //     padding-left: 24px;
+  //     padding-right: 24px;
+  //   }
+  // }
+  
+  .main-site {
+    transition: padding 0.25s ease;
+    &--still-header {
+      padding-top: 88px;
+      @include medium {
+        padding-top: 80px;
+      }
+      @include small {
+        padding-top: 72px;
+      }
+    }
+    &--transaction {
+      padding-top: 72px;
+      @include medium {
+        padding-top: 72px;
+     }
+    }
+  }

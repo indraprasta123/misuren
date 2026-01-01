@@ -1,0 +1,32 @@
+.footer-page {
+  padding: 20px;
+  background-color: #379237;
+  &__menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    :hover {
+      background-color: rgb(225, 85, 102);
+      transition: 1s;
+      border-radius: 30px;
+    }
+    &__text {
+      font-family: cursive;
+      font-weight: bold;
+      color: map-get($colors, white);
+    }
+    &__button {
+      background: transparent;
+      width: 35px;
+      height: 31px;
+      border: 0px solid transparent;
+      transition: 1s;
+      &__link {
+        &__image {
+          width: 80%;
+          transition: 1s;
+        }
+      }
+    }
+  }
+}

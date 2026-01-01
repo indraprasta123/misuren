@@ -1,0 +1,41 @@
+.container-prestasi {
+    &__menu {
+        display: flex;
+        padding: 0rem 12%;
+        &__left {
+            &__img {
+                width: 90%;
+            }
+        }
+        &__right {
+            &__h4 {
+                 font-family: cursive;  
+            }
+            &__icon {
+                position: relative;
+                bottom: 8px;
+                height: 16px;
+            }
+            &__h5 {
+                position: relative;
+                left: 20px;
+                top: -22px;
+                font-size: 12px;
+            }
+            &__text {
+                position: relative;
+                bottom: 25px;
+                width: 54%
+            }
+        }
+    }
+}
+
+@media (max-width: 500px) {
+    .container-prestasi__menu {
+        display: block;
+    }
+    .container-prestasi__menu__right {
+        margin-top: 15px;
+    }
+}
